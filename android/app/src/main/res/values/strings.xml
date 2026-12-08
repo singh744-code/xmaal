@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">M Series</string>
+    <string name="title_activity_main">M Series</string>
+    <string name="package_name">com.xhotseries.app</string>
+    <string name="custom_url_scheme">com.xhotseries.app</string>
+</resources>

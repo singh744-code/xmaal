@@ -1,0 +1,15 @@
+# Cloudflare Workers & Pages deploy config for the Xmaal directory.
+#
+# NOTE: no service bindings here on purpose — a self-referencing binding
+# (WORKER_SELF_REFERENCE -> "nextjs-tailwind-shadcn-ts") previously broke
+# deploys when that worker did not exist in the account. This file is
+# intentionally minimal and self-contained.
+name = "xmaal"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".next/static"
+
+[vars]
+# Directory site — all data is bundled + served via /api/sites; no secrets.
